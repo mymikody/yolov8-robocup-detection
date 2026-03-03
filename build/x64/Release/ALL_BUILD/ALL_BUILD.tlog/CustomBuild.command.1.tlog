@@ -1,0 +1,10 @@
+^C:\USERS\LAURE\DOCUMENTS\YOLO_WEBCAM_TEST\YOLO_CPP_TEST\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/laure/Documents/yolo_webcam_test/yolo_cpp_test -BC:/Users/laure/Documents/yolo_webcam_test/yolo_cpp_test/build --check-stamp-file C:/Users/laure/Documents/yolo_webcam_test/yolo_cpp_test/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
